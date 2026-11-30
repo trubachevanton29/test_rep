@@ -46,7 +46,7 @@
 
 /* USER CODE BEGIN PV */
 uint32_t test_tmp;
-uint16_t sdfsdf;
+uint16_t sdfsd = 17.f;
 
 /* USER CODE END PV */
 
