@@ -46,6 +46,7 @@
 
 /* USER CODE BEGIN PV */
 uint32_t test_tmp;
+uint16_t sdfsdf;
 
 /* USER CODE END PV */
 
