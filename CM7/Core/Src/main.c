@@ -45,7 +45,9 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-
+uint32_t test_tmp;
+uint16_t sdfsd = 17.f;
+int snezha;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
