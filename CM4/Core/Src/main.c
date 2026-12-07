@@ -35,6 +35,7 @@
 #ifndef HSEM_ID_0
 #define HSEM_ID_0 (0U) /* HW semaphore 0*/
 #endif
+uint8_t helloworld = 9;
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
